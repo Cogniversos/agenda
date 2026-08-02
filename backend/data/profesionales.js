@@ -159,9 +159,32 @@
 
     llavePago: "@LB3214854579"
 },
-
 {
     id: 8,
+    nombre: "Lesly Tatiana Gamboa",
+    color: "#E0E01D",
+
+    calendarId: "ltatiana.cogniversos@gmail.com",
+    token: "ltatiana",
+
+    horario: {
+        lunes: { inicio: "17:00", fin: "21:00" },
+        martes: { inicio: "17:00", fin: "21:00"  },
+        miercoles: { inicio: "17:00", fin: "21:00"  },
+        jueves: {inicio: "17:00", fin: "21:00" },
+        viernes: { inicio: "17:00", fin: "21:00"  },
+        sabado:null,
+        domingo: null
+    },
+
+    disponibilidad: "HT Lunes a viernes 5:00 pm – 9:00 pm · Sábados 10:40 am – 4:00 pm",
+
+    llavePago: "@LB3143260828"
+},
+
+
+{
+    id: 9,
     nombre: "Ana Lucía Pulido",
     color: "#6ee7b7",
 
@@ -184,7 +207,7 @@
 },
 
 {
-    id: 9,
+    id: 10,
     nombre: "Karen Useche",
     color: "#60a5fa",
 

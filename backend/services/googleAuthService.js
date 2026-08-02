@@ -13,6 +13,7 @@ const TOKENS = {
     alejandra: "TOKEN_ALEJANDRA",
     johanna: "TOKEN_JOHANNA",
     tatiana: "TOKEN_TATIANA",
+    ltatiana: "TOKEN_LTATIANA",
     elemileth: "TOKEN_ELEMILETH",
     daniel: "TOKEN_DANIEL",
     julieth: "TOKEN_JULIETH",
