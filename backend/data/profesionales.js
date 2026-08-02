@@ -137,9 +137,31 @@
 
     llavePago: "@LB3214854579"
 },
-
 {
     id: 7,
+    nombre: "Julieth Rey",
+    color: "#E0E01D",
+
+    calendarId: "julieth.cogniversos@gmail.com",
+    token: "julieth",
+
+    horario: {
+        lunes: { inicio: "17:00", fin: "21:00" },
+        martes: { inicio: "17:00", fin: "21:00"  },
+        miercoles: { inicio: "17:00", fin: "21:00"  },
+        jueves: {inicio: "17:00", fin: "21:00" },
+        viernes: { inicio: "17:00", fin: "21:00"  },
+        sabado:null,
+        domingo: null
+    },
+
+    disponibilidad: "HT Lunes a viernes 5:00 pm – 9:00 pm · Sábados 10:40 am – 4:00 pm",
+
+    llavePago: "@LB3214854579"
+},
+
+{
+    id: 8,
     nombre: "Ana Lucía Pulido",
     color: "#6ee7b7",
 
@@ -162,7 +184,7 @@
 },
 
 {
-    id: 8,
+    id: 9,
     nombre: "Karen Useche",
     color: "#60a5fa",
 
