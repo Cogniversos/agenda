@@ -32,16 +32,16 @@
     token: "alejandra",
 
     horario: {
-        lunes: { inicio: "09:00", fin: "15:00" },
-        martes: { inicio: "16:00", fin: "21:00" },
-        miercoles: { inicio: "09:00", fin: "15:00" },
-        jueves: { inicio: "16:00", fin: "21:00" },
-        viernes: { inicio: "09:00", fin: "15:00" },
+        lunes: { inicio: "09:00", fin: "17:00" },
+        martes: { inicio: "13:00", fin: "21:00" },
+        miercoles: { inicio: "09:00", fin: "17:00" },
+        jueves: { inicio: "13:00", fin: "21:00" },
+        viernes: { inicio: "09:00", fin: "17:00" },
         sabado: null,
         domingo: null
     },
 
-    disponibilidad: "HT Lunes, miércoles y viernes 9:00 am – 3:00 pm · Martes y jueves 4:00 pm – 9:00 pm",
+    disponibilidad: "HT Lunes, miércoles y viernes 9:00 am – 5:00 pm · Martes y jueves 1:00 pm – 9:00 pm",
 
     llavePago: "@LB3214854579"
 },
@@ -215,16 +215,16 @@
     token: "karen",
 
     horario: {
-        lunes: { inicio: "07:00", fin: "10:00" },
-        martes: { inicio: "07:00", fin: "10:00" },
-        miercoles: { inicio: "15:40", fin: "20:00" },
-        jueves: { inicio: "07:00", fin: "10:00" },
-        viernes: { inicio: "15:40", fin: "20:00" },
-        sabado: null,
+        lunes: { inicio: "15:00", fin: "20:00" },
+        martes: { inicio: "15:00", fin: "20:00" },
+        miercoles: { inicio: "15:00", fin: "20:00" },
+        jueves: { inicio: "15:00", fin: "20:00" },
+        viernes: null,
+        sabado: { inicio: "9:00", fin: "12:00" },
         domingo: null
     },
 
-    disponibilidad: "Lunes, martes y jueves 7:00 am – 10:00 am · Miércoles y viernes 3:40 pm – 8:00 pm",
+    disponibilidad: "Lunes a jueves 3:00 pm – 8:00 pm · Sábados 8:00 am – 12:00 pm",
 
     llavePago: "@LB3143260828"
 }
