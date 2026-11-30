@@ -55,16 +55,16 @@
     token: "johanna",
 
     horario: {
-        lunes: { inicio: "09:00", fin: "15:00" },
-        martes: { inicio: "13:00", fin: "19:00" },
-        miercoles: { inicio: "09:00", fin: "15:00" },
-        jueves: { inicio: "13:00", fin: "19:00" },
-        viernes: { inicio: "09:00", fin: "15:00" },
+        lunes: { inicio: "09:00", fin: "19:00" },
+        martes: { inicio: "09:00", fin: "19:00" },
+        miercoles: { inicio: "09:00", fin: "19:00" },
+        jueves: { inicio: "09:00", fin: "19:00" },
+        viernes: { inicio: "09:00", fin: "19:00" },
         sabado: null,
         domingo: null
     },
 
-    disponibilidad: "HT Lunes, miércoles y viernes 9:00 am – 3:00 pm · Martes y jueves 1:00 pm – 7:00 pm",
+    disponibilidad: "FT Lunes a viernes 9am a 7pm",
 
     llavePago: "@LB3214854579"
 },
