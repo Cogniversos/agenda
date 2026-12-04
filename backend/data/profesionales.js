@@ -133,7 +133,7 @@
         domingo: null
     },
 
-    disponibilidad: "HT Martes a viernes 4:00 pm – 9:00 pm · Sábados 10:40 am – 4:00 pm",
+    disponibilidad: "HT Martes a viernes 4:00 pm – 8:40 pm · Sábados 10:40 am – 4:00 pm",
 
     llavePago: "@LB3214854579"
 },
@@ -151,11 +151,11 @@
         miercoles: { inicio: "17:00", fin: "21:00"  },
         jueves: {inicio: "17:00", fin: "21:00" },
         viernes: { inicio: "17:00", fin: "21:00"  },
-        sabado:null,
+         sabado: { inicio: "9:00", fin: "15:00" },
         domingo: null
     },
 
-    disponibilidad: "HT Lunes a viernes 5:00 pm – 9:00 pm · Sábados 10:40 am – 4:00 pm",
+    disponibilidad: "HT Lunes a viernes 5:00 pm – 9:00 pm · Sábados 9:00 am – 3:00 pm",
 
     llavePago: "@LB3214854579"
 },
@@ -173,11 +173,11 @@
         miercoles: { inicio: "17:00", fin: "21:00"  },
         jueves: {inicio: "17:00", fin: "21:00" },
         viernes: { inicio: "17:00", fin: "21:00"  },
-        sabado:null,
+        sabado: { inicio: "9:00", fin: "15:00" },
         domingo: null
     },
 
-    disponibilidad: "HT Lunes a viernes 5:00 pm – 9:00 pm · Sábados 10:40 am – 4:00 pm",
+    disponibilidad: "HT Lunes a viernes 5:00 pm – 9:00 pm · Sábados 9:00 am – 3:00 pm",
 
     llavePago: "@LB3143260828"
 },
